@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "WayFinder",
+    "slug": "WayFinder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.tenderjuicy.WayFinder"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "093a8942-529b-4701-ac99-5fea6330fa6e"
+      }
+    }
+  }
+}
